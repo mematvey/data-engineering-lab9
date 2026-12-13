@@ -1,0 +1,6 @@
+PS C:\Users\memel\Desktop\Материалы, лабы\5 семестр\Инженерия Данных\task9> .\.venv\Scripts\python.exe src\setup_iceberg.py
+таблица: ('answers', 'decisions_v2')
+расположение: s3://hw8-lake/warehouse/answers/decisions_v2
+строк: 200
+колонки: vacancy_id int, grade string, work_format string, model string, answered_at string
+

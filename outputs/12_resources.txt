@@ -1,0 +1,4 @@
+PS C:\Users\memel\Desktop\Материалы, лабы\5 семестр\Инженерия Данных> Get-CimInstance Win32_OperatingSystem | Select-Object FreePhysicalMemory,TotalVisibleMemorySize
+FreePhysicalMemory TotalVisibleMemorySize
+------------------ ----------------------
+           1053932               14468056

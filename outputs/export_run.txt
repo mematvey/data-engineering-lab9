@@ -1,0 +1,13 @@
+       показатель значение
+            строк      200
+    grade unknown       83
+     grade middle       36
+       grade lead       32
+     grade senior       30
+     grade junior       19
+  формат удалённо       80
+    формат гибрид       43
+      формат офис       41
+формат не указано       36
+
+файл: C:\Users\memel\Desktop\Материалы, лабы\5 семестр\Инженерия Данных\task9\results\answers.csv

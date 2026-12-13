@@ -1,0 +1,5 @@
+PS C:\Users\memel\Desktop\Материалы, лабы\5 семестр\Инженерия Данных\task9> docker exec kafka-hw9-v2 kafka-consumer-groups --bootstrap-server localhost:19092 --describe --all-groups 2>$null | Where-Object { $_ -match "^(GROUP|hw9-)" } | ForEach-Object { ($_.Trim() -split "\s+")[0..5] -join " " } | Select-Object -Unique
+GROUP TOPIC PARTITION CURRENT-OFFSET LOG-END-OFFSET LAG
+hw9-decision vacancies 0 200 200 0
+hw9-sink answers 0 200 200 0
+

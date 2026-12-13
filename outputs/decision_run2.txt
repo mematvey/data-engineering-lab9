@@ -1,0 +1,102 @@
+run=2 группа=hw9-decision топик=vacancies пауза=1.5 с
+run=2 i=1 vacancy_id=107213156 grade=unknown format=гибрид elapsed=1.6s
+run=2 i=2 vacancy_id=107211223 grade=unknown format=удалённо elapsed=3.1s
+run=2 i=3 vacancy_id=107211044 grade=middle format=удалённо elapsed=4.7s
+run=2 i=4 vacancy_id=107207578 grade=middle format=гибрид elapsed=6.2s
+run=2 i=5 vacancy_id=107207033 grade=unknown format=удалённо elapsed=7.7s
+run=2 i=6 vacancy_id=107205893 grade=senior format=удалённо elapsed=9.2s
+run=2 i=7 vacancy_id=107203478 grade=unknown format=удалённо elapsed=10.7s
+run=2 i=8 vacancy_id=107199542 grade=senior format=удалённо elapsed=12.2s
+run=2 i=9 vacancy_id=107196858 grade=senior format=удалённо elapsed=13.7s
+run=2 i=10 vacancy_id=107195440 grade=senior format=гибрид elapsed=15.3s
+run=2 i=11 vacancy_id=107195286 grade=unknown format=удалённо elapsed=16.8s
+run=2 i=12 vacancy_id=107188717 grade=middle format=удалённо elapsed=18.3s
+run=2 i=13 vacancy_id=107187506 grade=unknown format=удалённо elapsed=19.8s
+run=2 i=14 vacancy_id=107186481 grade=lead format=удалённо elapsed=21.3s
+run=2 i=15 vacancy_id=107186217 grade=middle format=не указано elapsed=22.8s
+run=2 i=16 vacancy_id=107179725 grade=junior format=не указано elapsed=24.3s
+run=2 i=17 vacancy_id=107178430 grade=unknown format=удалённо elapsed=25.8s
+run=2 i=18 vacancy_id=107178219 grade=unknown format=не указано elapsed=27.4s
+run=2 i=19 vacancy_id=107172385 grade=lead format=гибрид elapsed=28.9s
+run=2 i=20 vacancy_id=107164531 grade=unknown format=не указано elapsed=30.4s
+run=2 i=21 vacancy_id=107012610 grade=unknown format=офис elapsed=31.9s
+run=2 i=22 vacancy_id=106994021 grade=unknown format=удалённо elapsed=33.4s
+run=2 i=23 vacancy_id=106981880 grade=unknown format=офис elapsed=34.9s
+run=2 i=24 vacancy_id=106971824 grade=unknown format=удалённо elapsed=36.5s
+run=2 i=25 vacancy_id=106925172 grade=unknown format=удалённо elapsed=38.0s
+run=2 i=26 vacancy_id=106917544 grade=middle format=удалённо elapsed=39.5s
+run=2 i=27 vacancy_id=106916309 grade=senior format=удалённо elapsed=41.0s
+run=2 i=28 vacancy_id=106906819 grade=lead format=офис elapsed=42.5s
+run=2 i=29 vacancy_id=106905938 grade=unknown format=гибрид elapsed=44.0s
+run=2 i=30 vacancy_id=106899382 grade=unknown format=не указано elapsed=45.5s
+run=2 i=31 vacancy_id=106898439 grade=unknown format=не указано elapsed=47.1s
+run=2 i=32 vacancy_id=106878924 grade=middle format=офис elapsed=48.6s
+run=2 i=33 vacancy_id=106737605 grade=unknown format=гибрид elapsed=50.1s
+run=2 i=34 vacancy_id=106727870 grade=unknown format=офис elapsed=51.6s
+run=2 i=35 vacancy_id=106703929 grade=middle format=не указано elapsed=53.1s
+run=2 i=36 vacancy_id=106672341 grade=lead format=гибрид elapsed=54.7s
+run=2 i=37 vacancy_id=106586762 grade=senior format=удалённо elapsed=56.2s
+run=2 i=38 vacancy_id=106585216 grade=middle format=не указано elapsed=57.7s
+run=2 i=39 vacancy_id=106448475 grade=unknown format=удалённо elapsed=59.2s
+run=2 i=40 vacancy_id=106442272 grade=unknown format=удалённо elapsed=60.7s
+run=2 i=41 vacancy_id=106440610 grade=senior format=офис elapsed=62.2s
+run=2 i=42 vacancy_id=106431146 grade=unknown format=не указано elapsed=63.7s
+run=2 i=43 vacancy_id=106415870 grade=lead format=офис elapsed=65.3s
+run=2 i=44 vacancy_id=106341721 grade=middle format=удалённо elapsed=66.8s
+run=2 i=45 vacancy_id=106213840 grade=lead format=гибрид elapsed=68.3s
+run=2 i=46 vacancy_id=106177002 grade=senior format=удалённо elapsed=69.8s
+run=2 i=47 vacancy_id=106027141 grade=unknown format=гибрид elapsed=71.3s
+run=2 i=48 vacancy_id=106011110 grade=unknown format=удалённо elapsed=72.8s
+run=2 i=49 vacancy_id=105990997 grade=senior format=офис elapsed=74.3s
+run=2 i=50 vacancy_id=105968418 grade=unknown format=удалённо elapsed=75.8s
+run=2 i=51 vacancy_id=105959736 grade=senior format=удалённо elapsed=77.4s
+run=2 i=52 vacancy_id=105934932 grade=unknown format=гибрид elapsed=78.9s
+run=2 i=53 vacancy_id=105934558 grade=unknown format=удалённо elapsed=80.4s
+run=2 i=54 vacancy_id=105933487 grade=lead format=офис elapsed=81.9s
+run=2 i=55 vacancy_id=105914972 grade=lead format=удалённо elapsed=83.4s
+run=2 i=56 vacancy_id=105910948 grade=unknown format=не указано elapsed=84.9s
+run=2 i=57 vacancy_id=105789271 grade=unknown format=офис elapsed=86.5s
+run=2 i=58 vacancy_id=105751730 grade=senior format=не указано elapsed=88.0s
+run=2 i=59 vacancy_id=105724691 grade=middle format=удалённо elapsed=89.5s
+run=2 i=60 vacancy_id=104729374 grade=unknown format=офис elapsed=91.0s
+run=2 i=61 vacancy_id=104598168 grade=junior format=гибрид elapsed=92.5s
+run=2 i=62 vacancy_id=103605799 grade=senior format=офис elapsed=94.0s
+run=2 i=63 vacancy_id=103116237 grade=senior format=офис elapsed=95.5s
+run=2 i=64 vacancy_id=102782076 grade=unknown format=не указано elapsed=97.1s
+run=2 i=65 vacancy_id=102727283 grade=lead format=гибрид elapsed=98.6s
+run=2 i=66 vacancy_id=102347474 grade=lead format=гибрид elapsed=100.2s
+run=2 i=67 vacancy_id=101883855 grade=unknown format=удалённо elapsed=101.7s
+run=2 i=68 vacancy_id=101666256 grade=senior format=удалённо elapsed=103.2s
+run=2 i=69 vacancy_id=100308149 grade=unknown format=удалённо elapsed=104.8s
+run=2 i=70 vacancy_id=98954915 grade=senior format=не указано elapsed=106.3s
+run=2 i=71 vacancy_id=83218454 grade=lead format=не указано elapsed=107.8s
+run=2 i=72 vacancy_id=80316425 grade=unknown format=удалённо elapsed=109.3s
+run=2 i=73 vacancy_id=67980553 grade=lead format=офис elapsed=110.8s
+run=2 i=74 vacancy_id=67980377 grade=lead format=офис elapsed=112.3s
+run=2 i=75 vacancy_id=107156520 grade=junior format=гибрид elapsed=113.9s
+run=2 i=76 vacancy_id=107156248 grade=middle format=гибрид elapsed=115.4s
+run=2 i=77 vacancy_id=107155843 grade=senior format=гибрид elapsed=116.9s
+run=2 i=78 vacancy_id=107154419 grade=middle format=удалённо elapsed=118.4s
+run=2 i=79 vacancy_id=107153229 grade=lead format=гибрид elapsed=119.9s
+run=2 i=80 vacancy_id=107152537 grade=lead format=гибрид elapsed=121.4s
+run=2 i=81 vacancy_id=107148903 grade=middle format=удалённо elapsed=122.9s
+run=2 i=82 vacancy_id=107141948 grade=senior format=гибрид elapsed=124.5s
+run=2 i=83 vacancy_id=107138787 grade=lead format=гибрид elapsed=126.0s
+run=2 i=84 vacancy_id=107136372 grade=lead format=гибрид elapsed=127.5s
+run=2 i=85 vacancy_id=107135278 grade=unknown format=офис elapsed=129.0s
+run=2 i=86 vacancy_id=107134334 grade=unknown format=удалённо elapsed=130.5s
+run=2 i=87 vacancy_id=107129495 grade=unknown format=офис elapsed=132.0s
+run=2 i=88 vacancy_id=107121914 grade=junior format=офис elapsed=133.5s
+run=2 i=89 vacancy_id=107118288 grade=unknown format=удалённо elapsed=135.1s
+run=2 i=90 vacancy_id=107114864 grade=unknown format=офис elapsed=136.6s
+run=2 i=91 vacancy_id=107104274 grade=junior format=гибрид elapsed=138.1s
+run=2 i=92 vacancy_id=107103221 grade=junior format=офис elapsed=139.6s
+run=2 i=93 vacancy_id=105852229 grade=unknown format=гибрид elapsed=141.1s
+run=2 i=94 vacancy_id=105835204 grade=middle format=удалённо elapsed=142.6s
+run=2 i=95 vacancy_id=105835180 grade=middle format=удалённо elapsed=144.1s
+run=2 i=96 vacancy_id=105665263 grade=unknown format=удалённо elapsed=145.7s
+run=2 i=97 vacancy_id=105652827 grade=unknown format=не указано elapsed=147.2s
+run=2 i=98 vacancy_id=103046907 grade=middle format=удалённо elapsed=148.7s
+run=2 i=99 vacancy_id=99570595 grade=unknown format=гибрид elapsed=150.2s
+run=2 i=100 vacancy_id=99567047 grade=unknown format=гибрид elapsed=151.7s
+run=2 обработано 100

@@ -1,0 +1,14 @@
+PS C:\Users\memel\Desktop\Материалы, лабы\5 семестр\Инженерия Данных\task9> Get-Content outputs\decision_run1.txt -Encoding UTF8 | Select-Object -Last 3
+run=1 i=98 vacancy_id=107217739 grade=senior format=удалённо elapsed=152.8s
+run=1 i=99 vacancy_id=107217029 grade=unknown format=не указано elapsed=154.3s
+run=1 i=100 vacancy_id=107213463 grade=unknown format=не указано elapsed=155.8s
+
+PS C:\Users\memel\Desktop\Материалы, лабы\5 семестр\Инженерия Данных\task9> Get-Content outputs\decision_run2.txt -Encoding UTF8 | Select-Object -First 4
+run=2 группа=hw9-decision топик=vacancies пауза=1.5 с
+run=2 i=1 vacancy_id=107213156 grade=unknown format=гибрид elapsed=1.6s
+run=2 i=2 vacancy_id=107211223 grade=unknown format=удалённо elapsed=3.1s
+run=2 i=3 vacancy_id=107211044 grade=middle format=удалённо elapsed=4.7s
+
+PS C:\Users\memel\Desktop\Материалы, лабы\5 семестр\Инженерия Данных\task9> Get-Content outputs\decision_run2.txt -Encoding UTF8 | Select-Object -Last 1
+run=2 обработано 100
+

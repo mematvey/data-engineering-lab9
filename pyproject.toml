@@ -1,0 +1,11 @@
+[project]
+name = "data-engineering-lab9"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.44.23",
+    "kafka-python>=3.0.13",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "pyiceberg[sql-sqlite]>=0.12.0",
+]
